@@ -235,11 +235,10 @@ Tableau de bord présentant mon profil, compétences et projets data réalisés.
 #### Sections principales
 
 **1. En-tête : Présentation**
-- Nom, titre, photo professionnelle
-- Bio courte (3-4 lignes)
+- Nom, titre
+- Bio courte 
 
 **2. Compétences Techniques**
-- Visual : Gauge charts (jauge)
 - Compétences évaluées : SQL, Python, Power BI, Excel, R
 
 **3. Expérience Professionnelle**
